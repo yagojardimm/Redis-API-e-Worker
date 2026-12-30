@@ -38,7 +38,7 @@ async def lifespan(app: FastAPI):
 
 
 app = FastAPI(
-    title="Atividade Redis",
+    title="Redis Async API & Worker",
     description="Cache, fila, contador e rate limiting usando Redis.",
     lifespan=lifespan,
 )
